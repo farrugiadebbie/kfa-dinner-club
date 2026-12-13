@@ -1,6 +1,6 @@
 // Keeps the app's own files on the phone so it opens fast and installs as an app.
 // Club data always comes fresh from the Sheet; it is never cached here.
-const CACHE = 'kfa-v1';
+const CACHE = 'kfa-v2';
 const SHELL = ['./', 'index.html', 'config.js', 'assets.js', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/logo.png', 'icons/favicon.png',
   'avatars/Andie.jpg', 'avatars/Becky.jpg', 'avatars/Karolina.jpg', 'avatars/Lily.jpg', 'avatars/Laura.jpg', 'avatars/Mollie.jpg'];
